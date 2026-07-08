@@ -1,0 +1,12 @@
+venv/
+.env
+.git/
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+database_agent/__pycache__/
+database_agent/.adk/
+.env.*
+*.log

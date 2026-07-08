@@ -1,0 +1,22 @@
+Tables:
+
+patients
+- patient_id integer primary key
+- age integer
+- anaemia integer, 0 = no, 1 = yes
+- creatinine_phosphokinase integer
+- diabetes integer, 0 = no, 1 = yes
+- ejection_fraction integer
+- high_blood_pressure integer, 0 = no, 1 = yes
+- platelets double precision
+- serum_creatinine double precision
+- serum_sodium integer
+- sex integer, 0 = female, 1 = male
+- smoking integer, 0 = no, 1 = yes
+- time integer
+- "DEATH_EVENT" integer, 0 = survived, 1 = died
+
+predictions
+- id integer primary key
+- input_data character varying
+- prediction_result character varying
