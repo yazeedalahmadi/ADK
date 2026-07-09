@@ -8,7 +8,7 @@ schema_text = Path(__file__).with_name("schema.txt").read_text()
 
 root_agent = Agent(
     name="rds_database_chatbot",
-    model="gemini-3-flash-preview",
+    model="gemini-2.5-flash-lite",
     description="A chatbot that answers questions about an Amazon RDS PostgreSQL database.",
     instruction=f"""
 You are an expert PostgreSQL data analyst chatbot.
